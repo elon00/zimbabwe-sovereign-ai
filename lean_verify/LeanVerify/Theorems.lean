@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms zimbabwe_sovereign_ai_reentrancy_blocked
+#print axioms zimbabwe_sovereign_ai_underpaid_rejected
+#print axioms zimbabwe_sovereign_ai_zero_owner_rejected
+#print axioms zimbabwe_sovereign_ai_mint_preserves_cap
+#print axioms zimbabwe_sovereign_ai_mint_conserves_supply_diff
+end LeanVerify
